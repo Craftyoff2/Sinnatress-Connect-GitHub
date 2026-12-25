@@ -1,0 +1,500 @@
+﻿{
+    "iconDefinitions":  {
+                            "_apple":  {
+                                           "iconPath":  "./icons/apple.svg"
+                                       },
+                            "_batch":  {
+                                           "iconPath":  "./icons/batch.svg"
+                                       },
+                            "_c":  {
+                                       "iconPath":  "./icons/c.svg"
+                                   },
+                            "_clojure":  {
+                                             "iconPath":  "./icons/clojure.svg"
+                                         },
+                            "_coffee":  {
+                                            "iconPath":  "./icons/coffee.svg"
+                                        },
+                            "_cpp":  {
+                                         "iconPath":  "./icons/cpp.svg"
+                                     },
+                            "_csharp":  {
+                                            "iconPath":  "./icons/csharp.png"
+                                        },
+                            "_css":  {
+                                         "iconPath":  "./icons/css.svg"
+                                     },
+                            "_docker":  {
+                                            "iconPath":  "./icons/docker.svg"
+                                        },
+                            "_fsharp":  {
+                                            "iconPath":  "./icons/fsharp.svg"
+                                        },
+                            "_go":  {
+                                        "iconPath":  "./icons/go.svg"
+                                    },
+                            "_handlebars":  {
+                                                "iconPath":  "./icons/handlebars.svg"
+                                            },
+                            "_html":  {
+                                          "iconPath":  "./icons/html.svg"
+                                      },
+                            "_jade":  {
+                                          "iconPath":  "./icons/jade.svg"
+                                      },
+                            "_java":  {
+                                          "iconPath":  "./icons/java.svg"
+                                      },
+                            "_javascript":  {
+                                                "iconPath":  "./icons/javascript.svg"
+                                            },
+                            "_json":  {
+                                          "iconPath":  "./icons/json.svg"
+                                      },
+                            "_less":  {
+                                          "iconPath":  "./icons/less.svg"
+                                      },
+                            "_lua":  {
+                                         "iconPath":  "./icons/lua.svg"
+                                     },
+                            "_markdown":  {
+                                              "iconPath":  "./icons/markdown.svg"
+                                          },
+                            "_matlab":  {
+                                            "iconPath":  "./icons/matlab.svg"
+                                        },
+                            "_perl":  {
+                                          "iconPath":  "./icons/perl.svg"
+                                      },
+                            "_php":  {
+                                         "iconPath":  "./icons/php.svg"
+                                     },
+                            "_powershell":  {
+                                                "iconPath":  "./icons/powershell.svg"
+                                            },
+                            "_python":  {
+                                            "iconPath":  "./icons/python.svg"
+                                        },
+                            "_r":  {
+                                       "iconPath":  "./icons/r.svg"
+                                   },
+                            "_react":  {
+                                           "iconPath":  "./icons/react.svg"
+                                       },
+                            "_ruby":  {
+                                          "iconPath":  "./icons/ruby.svg"
+                                      },
+                            "_rust":  {
+                                          "iconPath":  "./icons/rust.svg"
+                                      },
+                            "_scss":  {
+                                          "iconPath":  "./icons/scss.svg"
+                                      },
+                            "_shellscript":  {
+                                                 "iconPath":  "./icons/shellscript.svg"
+                                             },
+                            "_sql":  {
+                                         "iconPath":  "./icons/sql.svg"
+                                     },
+                            "_swift":  {
+                                           "iconPath":  "./icons/swift.svg"
+                                       },
+                            "_typescript":  {
+                                                "iconPath":  "./icons/typescript.svg"
+                                            },
+                            "_vb":  {
+                                        "iconPath":  "./icons/vb.svg"
+                                    },
+                            "_xml":  {
+                                         "iconPath":  "./icons/xml.svg"
+                                     },
+                            "_xsl":  {
+                                         "iconPath":  "./icons/xsl.svg"
+                                     },
+                            "_yml":  {
+                                         "iconPath":  "./icons/yml.svg"
+                                     },
+                            "_data":  {
+                                          "iconPath":  "./icons/data.svg"
+                                      },
+                            "_excel":  {
+                                           "iconPath":  "./icons/excel.svg"
+                                       },
+                            "_folder_closed":  {
+                                                   "iconPath":  "./icons/folder_closed.svg"
+                                               },
+                            "_folder_open":  {
+                                                 "iconPath":  "./icons/folder_open.svg"
+                                             },
+                            "_font":  {
+                                          "iconPath":  "./icons/font.svg"
+                                      },
+                            "_generic":  {
+                                             "iconPath":  "./icons/generic.svg"
+                                         },
+                            "_ini":  {
+                                         "iconPath":  "./icons/ini.svg"
+                                     },
+                            "_opensees":  {
+                                              "iconPath":  "./icons/opensees.svg"
+                                          },
+                            "_pdf":  {
+                                         "iconPath":  "./icons/pdf.svg"
+                                     },
+                            "_txt":  {
+                                         "iconPath":  "./icons/txt.svg"
+                                     },
+                            "_word":  {
+                                          "iconPath":  "./icons/word.svg"
+                                      },
+                            "_zip":  {
+                                         "iconPath":  "./icons/zip.svg"
+                                     },
+                            "_exe":  {
+                                         "iconPath":  "./icons/exe.svg"
+                                     },
+                            "_git":  {
+                                         "iconPath":  "./icons/git.svg"
+                                     },
+                            "_gitcat":  {
+                                            "iconPath":  "./icons/gitcat.svg"
+                                        },
+                            "_image":  {
+                                           "iconPath":  "./icons/image.svg"
+                                       },
+                            "_jupyter":  {
+                                             "iconPath":  "./icons/jupyter.svg"
+                                         },
+                            "_sketchup":  {
+                                              "iconPath":  "./icons/sketchup.svg"
+                                          },
+                            "_svg":  {
+                                         "iconPath":  "./icons/svg.svg"
+                                     },
+                            "_tex":  {
+                                         "iconPath":  "./icons/tex.svg"
+                                     },
+                            "_vlang":  {
+                                           "iconPath":  "./icons/vlang.png"
+                                       },
+                            "_ada":  {
+                                         "iconPath":  "./icons/ada.png"
+                                     },
+                            "_assembly":  {
+                                              "iconPath":  "./icons/assembly.png"
+                                          },
+                            "_scala":  {
+                                           "iconPath":  "./icons/scala.png"
+                                       },
+                            "_svelte":  {
+                                            "iconPath":  "./icons/svelte.png"
+                                        },
+                            "_godot":  {
+                                           "iconPath":  "./icons/godot.png"
+                                       },
+                            "_groovy":  {
+                                            "iconPath":  "./icons/groovy.png"
+                                        },
+                            "_cobol":  {
+                                           "iconPath":  "./icons/cobol.png"
+                                       },
+                            "_erlang":  {
+                                            "iconPath":  "./icons/erlang.png"
+                                        },
+                            "_d":  {
+                                       "iconPath":  "./icons/d.png"
+                                   },
+                            "_solidity":  {
+                                              "iconPath":  "./icons/solidity.png"
+                                          },
+                            "_astro":  {
+                                           "iconPath":  "./icons/astro.png"
+                                       },
+                            "_julia":  {
+                                           "iconPath":  "./icons/julia.png"
+                                       },
+                            "_pascal":  {
+                                            "iconPath":  "./icons/pascal.png"
+                                        },
+                            "_vue":  {
+                                         "iconPath":  "./icons/vue.png"
+                                     },
+                            "_diff":  {
+                                          "iconPath":  "./icons/diff.svg"
+                                      },
+                            "_zig":  {
+                                         "iconPath":  "./icons/zig.png"
+                                     },
+                            "_graphql":  {
+                                             "iconPath":  "./icons/graphql.png"
+                                         },
+                            "_dart":  {
+                                          "iconPath":  "./icons/dart.png"
+                                      },
+                            "_fortran":  {
+                                             "iconPath":  "./icons/fortran.png"
+                                         },
+                            "_ocaml":  {
+                                           "iconPath":  "./icons/ocaml.png"
+                                       },
+                            "_apex":  {
+                                          "iconPath":  "./icons/apex.svg"
+                                      },
+                            "_elixir":  {
+                                            "iconPath":  "./icons/elixir.png"
+                                        },
+                            "_hcl":  {
+                                         "iconPath":  "./icons/hcl.png"
+                                     },
+                            "_wasm":  {
+                                          "iconPath":  "./icons/wasm.png"
+                                      },
+                            "_haskell":  {
+                                             "iconPath":  "./icons/haskell.png"
+                                         },
+                            "_makefile":  {
+                                              "iconPath":  "./icons/makefile.png"
+                                          },
+                            "_cmake":  {
+                                           "iconPath":  "./icons/cmake.png"
+                                       },
+                            "_nix":  {
+                                         "iconPath":  "./icons/nix.png"
+                                     },
+                            "_terraform":  {
+                                               "iconPath":  "./icons/terraform.png"
+                                           },
+                            "_protobuf":  {
+                                              "iconPath":  "./icons/protobuf.svg"
+                                          },
+                            "_crystal":  {
+                                             "iconPath":  "./icons/crystal.png"
+                                         },
+                            "_racket":  {
+                                            "iconPath":  "./icons/racket.png"
+                                        },
+                            "_nim":  {
+                                         "iconPath":  "./icons/nim.png"
+                                     },
+                            "_vala":  {
+                                          "iconPath":  "./icons/vala.png"
+                                      },
+                            "_kotlin":  {
+                                            "iconPath":  "./icons/kotlin.png"
+                                        },
+                            "_tcl":  {
+                                         "iconPath":  "./icons/tcl.svg"
+                                     },
+                            "_mcmeta": { "iconPath": "./icons/mcmeta.svg" },
+                            "_mcfunction": { "iconPath": "./icons/mcfunction.svg" },
+                            "_nbt": { "iconPath": "./icons/nbt.svg" },
+                            "_mca": { "iconPath": "./icons/mca.svg" },
+                            "_mcr": { "iconPath": "./icons/mcr.svg" },
+                            "_schematic": { "iconPath": "./icons/schematic.svg" },
+                            "_mcstructure": { "iconPath": "./icons/mcstructure.svg" },
+                            "_mcworld": { "iconPath": "./icons/mcworld.svg" },
+                            "_mcpack": { "iconPath": "./icons/mcpack.svg" },
+                            "_mcaddon": { "iconPath": "./icons/mcaddon.svg" },
+                            "_mcproject": { "iconPath": "./icons/mcproject.svg" },
+                            "_mcserver": { "iconPath": "./icons/mcserver.svg" }
+                        },
+    "file":  "_generic",
+    "folder":  "_folder_closed",
+    "folderExpanded":  "_folder_open",
+    "languageIds":  {
+
+                    },
+    "fileExtensions":  {
+                           "bash":  "_shellscript",
+                           "bat":  "_batch",
+                           "c":  "_c",
+                           "cc":  "_cpp",
+                           "clj":  "_clojure",
+                           "cljc":  "_clojure",
+                           "cljs":  "_clojure",
+                           "cmd":  "_shellscript",
+                           "coffee":  "_coffee",
+                           "cpp":  "_cpp",
+                           "cs":  "_csharp",
+                           "css":  "_css",
+                           "cxx":  "_cpp",
+                           "Docker":  "_docker",
+                           "dockerfile":  "_docker",
+                           "edn":  "_clojure",
+                           "es6":  "_javascript",
+                           "fs":  "_fsharp",
+                           "fsi":  "_fsharp",
+                           "fsx":  "_fsharp",
+                           "go":  "_go",
+                           "handlebars":  "_handlebars",
+                           "hpp":  "_cpp",
+                           "htm":  "_html",
+                           "html":  "_html",
+                           "jade":  "_jade",
+                           "jar":  "_java",
+                           "java":  "_java",
+                           "js.coffee":  "_coffee",
+                           "js":  "_javascript",
+                           "json":  "_json",
+                           "jsx":  "_react",
+                           "less":  "_less",
+                           "lua":  "_lua",
+                           "m":  "_matlab",
+                           "markdown":  "_markdown",
+                           "md":  "_markdown",
+                           "perl":  "_perl",
+                           "php":  "_php",
+                           "pl":  "_perl",
+                           "pm":  "_perl",
+                           "ps1":  "_powershell",
+                           "py":  "_python",
+                           "pyw":  "_python",
+                           "rb":  "_ruby",
+                           "rs":  "_rust",
+                           "sass":  "_scss",
+                           "scss":  "_scss",
+                           "sh":  "_shellscript",
+                           "sql":  "_sql",
+                           "swift":  "_swift",
+                           "ts":  "_typescript",
+                           "tsx":  "_react",
+                           "vb":  "_vb",
+                           "xml":  "_xml",
+                           "xsl":  "_xsl",
+                           "yaml":  "_yml",
+                           "yml":  "_yml",
+                           "7z":  "_zip",
+                           "doc":  "_word",
+                           "docx":  "_word",
+                           "gz":  "_zip",
+                           "ini":  "_ini",
+                           "out":  "_data",
+                           "pdf":  "_pdf",
+                           "rar":  "_zip",
+                           "tar":  "_zip",
+                           "ttf":  "_font",
+                           "txt":  "_txt",
+                           "woff":  "_font",
+                           "woff2":  "_font",
+                           "xls":  "_excel",
+                           "xlsx":  "_excel",
+                           "zip":  "_zip",
+                           "bmp":  "_image",
+                           "exe":  "_exe",
+                           "git-commit":  "_git",
+                           "git-rebase":  "_git",
+                           "gitattributes":  "_gitcat",
+                           "gitignore":  "_gitcat",
+                           "gitkeep":  "_gitcat",
+                           "gitmodules":  "_gitcat",
+                           "ipynb":  "_jupyter",
+                           "jpeg":  "_image",
+                           "jpg":  "_image",
+                           "patch":  "_git",
+                           "png":  "_image",
+                           "skp":  "_sketchup",
+                           "svg":  "_svg",
+                           "tex":  "_tex",
+                           "tif":  "_image",
+                           "vue":  "_vue",
+                           "cr":  "_crystal",
+                           "erl":  "_erlang",
+                           "astro":  "_astro",
+                           "asm":  "_assembly",
+                           "proto":  "_protobuf",
+                           "f90":  "_fortran",
+                           "sol":  "_solidity",
+                           "jl":  "_julia",
+                           "cls":  "_apex",
+                           "nim":  "_nim",
+                           "zsh":  "_shellscript",
+                           "scala":  "_scala",
+                           "ex":  "_elixir",
+                           "hcl":  "_hcl",
+                           "toml":  "_ini",
+                           "svelte":  "_svelte",
+                           "r":  "_r",
+                           "csv":  "_data",
+                           "graphql":  "_graphql",
+                           "v":  "_vlang",
+                           "d":  "_d",
+                           "adb":  "_ada",
+                           "cob":  "_cobol",
+                           "wat":  "_wasm",
+                           "ml":  "_ocaml",
+                           "vala":  "_vala",
+                           "fish":  "_shellscript",
+                           "jsonc":  "_json",
+                           "rkt":  "_racket",
+                           "groovy":  "_groovy",
+                           "zig":  "_zig",
+                           "hs":  "_haskell",
+                           "gd":  "_godot",
+                           "dart":  "_dart",
+                           "nix":  "_nix",
+                           "tf":  "_terraform",
+                           "kt":  "_kotlin",
+                           "pas":  "_pascal",
+                           "tcl":  "_tcl",
+                           "gemfile":  "_ruby",
+                           "diff":  "_diff",
+                           "mcmeta":  "_mcmeta",
+                           "mcfunction":  "_mcfunction",
+                           "nbt":  "_nbt",
+                           "mca":  "_mca",
+                           "mcr":  "_mcr",
+                           "schem":  "_schematic",
+                           "schematic":  "_schematic",
+                           "mcstructure":  "_mcstructure",
+                           "mcworld":  "_mcworld",
+                           "mcpack":  "_mcpack",
+                           "mcaddon":  "_mcaddon",
+                           "mcproject":  "_mcproject"
+                       },
+    "fileNames":  {
+                      "opensees.exe":  "_opensees",
+                      "openseesSP.exe":  "_opensees",
+                      "openseesMP.exe":  "_opensees",
+                      "Dockerfile":  "_docker",
+                      "Makefile":  "_makefile",
+                      "CMakeLists.txt":  "_cmake",
+                      "pack.mcmeta":  "_mcmeta",
+                      "server.properties":  "_mcserver",
+                      "fabric.mod.json":  "_mcpack",
+                      "paper-global.yml":  "_mcserver",
+                      "paper-world-defaults.yml":  "_mcserver"
+                  },
+    "folderNames":  {
+                      "datapacks": "_mcpack",
+                      "resourcepacks": "_mcpack",
+                      "resource-packs": "_mcpack",
+                      "behavior_packs": "_mcaddon",
+                      "behaviorpacks": "_mcaddon",
+                      "functions": "_mcfunction",
+                      "structures": "_mcstructure",
+                      "loot_tables": "_mcmeta",
+                      "recipes": "_mcmeta",
+                      "advancements": "_mcmeta",
+                      "textures": "_mcworld",
+                      "models": "_mcstructure",
+                      "blockstates": "_schematic",
+                      "world": "_mcworld"
+                  },
+    "folderNamesExpanded":  {
+                              "datapacks": "_mcpack",
+                              "resourcepacks": "_mcpack",
+                              "resource-packs": "_mcpack",
+                              "behavior_packs": "_mcaddon",
+                              "behaviorpacks": "_mcaddon",
+                              "functions": "_mcfunction",
+                              "structures": "_mcstructure",
+                              "loot_tables": "_mcmeta",
+                              "recipes": "_mcmeta",
+                              "advancements": "_mcmeta",
+                              "textures": "_mcworld",
+                              "models": "_mcstructure",
+                              "blockstates": "_schematic",
+                              "world": "_mcworld"
+                  }
+}
+

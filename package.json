@@ -1,0 +1,181 @@
+{
+  "name": "sinnatress-connect",
+  "displayName": "Sinnatress Connect",
+  "description": "A branded editor studio with coordinated file icons, colors, and workspace controls",
+  "version": "1.0.0",
+  "publisher": "crafty-productions",
+  "icon": "assets/sinnatress-connect-logo.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Other", "Themes"],
+  "activationEvents": ["*"],
+  "main": "./extension.js",
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "sinnatress-connect-icons",
+        "label": "Sinnatress Connect Icons",
+        "path": "./sinnatress-icon-assignments.json"
+      }
+    ],
+    "themes": [
+      {
+        "label": "Sinnatress Connect Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sinnatress-connect-midnight-color-theme.json"
+      },
+      {
+        "label": "Sinnatress Connect Daylight",
+        "uiTheme": "vs",
+        "path": "./themes/sinnatress-connect-daylight-color-theme.json"
+      },
+      {
+        "label": "Sinnatress Connect Aurora",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sinnatress-connect-aurora-color-theme.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "sinnatressConnect.showPalette",
+        "title": "Sinnatress Connect: Preview Color Palette"
+      },
+      {
+        "command": "sinnatressConnect.showLegend",
+        "title": "Sinnatress Connect: Show File Color Legend"
+      },
+      {
+        "command": "sinnatressConnect.applyPreset",
+        "title": "Sinnatress Connect: Choose Workspace Color Preset"
+      },
+      {
+        "command": "sinnatressConnect.showSplash",
+        "title": "Sinnatress Connect: Show Animated Splash Screen"
+      },
+      {
+        "command": "sinnatressConnect.openCustomSettings",
+        "title": "Sinnatress Connect: Open Custom Settings"
+      },
+      {
+        "command": "sinnatressConnect.openSettingsJson",
+        "title": "Sinnatress Connect: Open Settings JSON"
+      },
+      {
+        "command": "sinnatressConnect.openStudio",
+        "title": "Sinnatress Connect: Open Studio"
+      }
+    ],
+    "configuration": {
+      "title": "Sinnatress Connect",
+      "properties": {
+        "sinnatressConnect.enabled": {
+          "type": "boolean",
+          "default": true,
+          "scope": "resource",
+          "description": "Master switch for Sinnatress Connect decorations."
+        },
+        "sinnatressConnect.splash.showOnStartup": {
+          "type": "boolean",
+          "default": false,
+          "scope": "window",
+          "description": "Show the animated Sinnatress Connect splash each time VS Code opens."
+        },
+        "sinnatressConnect.files.enabled": {
+          "type": "boolean",
+          "default": true,
+          "scope": "resource",
+          "description": "Color file names in the Explorer."
+        },
+        "sinnatressConnect.folders.enabled": {
+          "type": "boolean",
+          "default": true,
+          "scope": "resource",
+          "description": "Color recognized folder names in the Explorer."
+        },
+        "sinnatressConnect.minecraftFormatting.enabled": {
+          "type": "boolean",
+          "default": true,
+          "scope": "resource",
+          "description": "Preview Minecraft § color and style codes in open text files, including resource-pack files."
+        },
+        "sinnatressConnect.preset": {
+          "type": "string",
+          "enum": ["base16", "pastel", "oceanic", "vivid"],
+          "default": "base16",
+          "scope": "window",
+          "description": "The current workspace color preset. Use the Choose Workspace Color Preset command to change it."
+        },
+        "sinnatressConnect.customColors.extensions": {
+          "type": "object",
+          "default": {},
+          "scope": "resource",
+          "description": "Custom colors keyed by extension (for example .astro). Use a palette color ID, or an empty string to disable that extension’s color.",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^(lmvs\\.[A-Za-z]+)?$"
+          }
+        },
+        "sinnatressConnect.customColors.filenames": {
+          "type": "object",
+          "default": {},
+          "scope": "resource",
+          "description": "Custom colors keyed by exact filename. Matching is case-insensitive. Use a palette color ID, or an empty string to disable that filename’s color.",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^(lmvs\\.[A-Za-z]+)?$"
+          }
+        },
+        "sinnatressConnect.customColors.folders": {
+          "type": "object",
+          "default": {},
+          "scope": "resource",
+          "description": "Custom colors keyed by folder name. Matching is case-insensitive. Use a palette color ID, or an empty string to disable that folder’s color.",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^(lmvs\\.[A-Za-z]+)?$"
+          }
+        }
+      }
+    },
+    "colors": [
+      { "id": "lmvs.yellow",      "description": "Medium Yellow (JS, JSON)",          "defaults": { "dark": "#f4bf75", "light": "#c8963e" } },
+      { "id": "lmvs.lightYellow", "description": "Light Yellow (Notes, Logs)",        "defaults": { "dark": "#f7d694", "light": "#d4a64a" } },
+      { "id": "lmvs.darkYellow",  "description": "Dark Yellow (Config, YAML)",        "defaults": { "dark": "#d89e3c", "light": "#a8761c" } },
+
+      { "id": "lmvs.orange",      "description": "Medium Orange (HTML, Rust, Swift)", "defaults": { "dark": "#d28445", "light": "#b86b2c" } },
+      { "id": "lmvs.lightOrange", "description": "Light Orange (SVG, Fonts)",         "defaults": { "dark": "#e8a268", "light": "#c97d3e" } },
+      { "id": "lmvs.darkOrange",  "description": "Dark Orange (Archives, XML)",       "defaults": { "dark": "#a35d24", "light": "#874814" } },
+
+      { "id": "lmvs.red",         "description": "Medium Red (Ruby, PDF, Java)",      "defaults": { "dark": "#ac4142", "light": "#8a292a" } },
+      { "id": "lmvs.lightRed",    "description": "Light Red (Git, Alerts)",           "defaults": { "dark": "#d46a6b", "light": "#b04849" } },
+      { "id": "lmvs.maroon",      "description": "Maroon / Dark Red (Scala, Perl)",   "defaults": { "dark": "#8f3233", "light": "#702021" } },
+
+      { "id": "lmvs.pink",        "description": "Medium Pink (Sass, GraphQL)",       "defaults": { "dark": "#d670a6", "light": "#b34d83" } },
+      { "id": "lmvs.lightPink",   "description": "Light Pink (Design, Figma)",        "defaults": { "dark": "#e89bc4", "light": "#c7739f" } },
+
+      { "id": "lmvs.purple",      "description": "Medium Purple (PHP, Kotlin, Media)","defaults": { "dark": "#aa759f", "light": "#84507a" } },
+      { "id": "lmvs.lightPurple", "description": "Light Purple (Lua, Elixir)",        "defaults": { "dark": "#c79bc0", "light": "#9e7097" } },
+      { "id": "lmvs.darkPurple",  "description": "Dark Purple (C#, .NET)",            "defaults": { "dark": "#7e5075", "light": "#613859" } },
+
+      { "id": "lmvs.blue",        "description": "Medium Blue (CSS, TS, React, C++)", "defaults": { "dark": "#6a9fb5", "light": "#467a90" } },
+      { "id": "lmvs.lightBlue",   "description": "Light Blue (Go, Docker, Images)",   "defaults": { "dark": "#8ec0d6", "light": "#5e93ab" } },
+      { "id": "lmvs.darkBlue",    "description": "Dark Blue (TypeScript, PowerShell)","defaults": { "dark": "#46788d", "light": "#315d70" } },
+
+      { "id": "lmvs.cyan",        "description": "Medium Cyan (Markdown, SQL, Dart)", "defaults": { "dark": "#75b5aa", "light": "#4d8c82" } },
+      { "id": "lmvs.lightCyan",   "description": "Light Cyan (Docs, Templates)",      "defaults": { "dark": "#9cd4ca", "light": "#6aa89e" } },
+      { "id": "lmvs.darkCyan",    "description": "Dark Cyan (Databases, Prisma)",     "defaults": { "dark": "#4d8a80", "light": "#366b62" } },
+
+      { "id": "lmvs.green",       "description": "Medium Green (Python, Vue, Shell)", "defaults": { "dark": "#90a959", "light": "#6a8236" } },
+      { "id": "lmvs.lightGreen",  "description": "Light Green (Env, Node, CSV)",      "defaults": { "dark": "#b2c97d", "light": "#859e4e" } },
+      { "id": "lmvs.darkGreen",   "description": "Dark Green (Excel, Nginx)",         "defaults": { "dark": "#667d35", "light": "#4d6122" } },
+
+      { "id": "lmvs.brown",       "description": "Brown (CoffeeScript, Data, Misc)",  "defaults": { "dark": "#8f5536", "light": "#703e23" } },
+      { "id": "lmvs.lightBrown",  "description": "Light Brown (Data, Documentation)", "defaults": { "dark": "#b9825f", "light": "#936345" } },
+      { "id": "lmvs.darkBrown",   "description": "Dark Brown (Build and Package Files)", "defaults": { "dark": "#68402d", "light": "#4e2d1f" } },
+      { "id": "lmvs.grey",        "description": "Medium Grey (Configs, Lockfiles)",  "defaults": { "dark": "#8f9396", "light": "#686c6f" } },
+      { "id": "lmvs.lightGrey",   "description": "Light Grey (Text, Misc)",           "defaults": { "dark": "#b5b8ba", "light": "#878a8c" } },
+      { "id": "lmvs.darkGrey",    "description": "Dark Grey (Binaries, Ignored)",     "defaults": { "dark": "#65686b", "light": "#4b4e50" } }
+    ]
+  }
+}
